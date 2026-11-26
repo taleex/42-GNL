@@ -6,7 +6,7 @@
 /*   By: jorgferr <jorgferr@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 10:45:14 by jorgferr          #+#    #+#             */
-/*   Updated: 2026/11/15 13:37:52 by jorgferr         ###   ########.fr       */
+/*   Updated: 2026/11/26 11:30:07 by jorgferr         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ static char	*ft_buffer_join(char *buf, int fd)
 }
 char	*get_next_line(int fd)
 {
-	static char *buf;
+	static char buf[BUFFER_SIZE + 1];
 	char *temp;
 	int by_r;
 
