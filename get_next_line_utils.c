@@ -6,7 +6,7 @@
 /*   By: jorgferr <jorgferr@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 10:43:53 by jorgferr          #+#    #+#             */
-/*   Updated: 2026/11/15 13:13:39 by jorgferr         ###   ########.fr       */
+/*   Updated: 2026/12/02 12:44:33 by jorgferr         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -69,4 +69,49 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	}
 	res[sizetotal] = '\0';
 	return (res);
+}
+
+void	*ft_memmove(void *dest, const void *src, size_t n)
+{
+	size_t	i;
+	char	*destmov;
+	char	*srcmov;
+
+	if (!dest && !src)
+		return (NULL);
+	destmov = (char *)dest;
+	srcmov = (char *)src;
+	i = 0;
+	if (destmov > srcmov)
+	{
+		while (n--)
+		{
+			destmov[n] = srcmov[n];
+		}
+	}
+	else
+	{
+		while (i < n)
+		{
+			destmov[i] = srcmov[i];
+			i++;
+		}
+	}
+	return (destmov);
+}
+
+char	*ft_strcut(char *line, char *buf, ssize_t nl)
+{
+	ssize_t	left;
+	size_t	len;
+
+	if (!line || !buf || nl < 0)
+		return (NULL);
+	len = ft_strlen(line);
+	if (len < (size_t) nl)
+		return (NULL);
+	left = len - nl;
+	ft_memmove(buf, line + nl, left + 1);
+	line[nl] = '\0';
+	return (line);
 }
