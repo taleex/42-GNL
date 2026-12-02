@@ -6,7 +6,7 @@
 /*   By: jorgferr <jorgferr@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 10:43:53 by jorgferr          #+#    #+#             */
-/*   Updated: 2026/12/02 12:44:33 by jorgferr         ###   ########.fr       */
+/*   Updated: 2026/12/02 12:47:48 by jorgferr         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -100,7 +100,7 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	return (destmov);
 }
 
-char	*ft_strcut(char *line, char *buf, ssize_t nl)
+char	*ft_split_buf(char *line, char *buf, ssize_t nl)
 {
 	ssize_t	left;
 	size_t	len;
