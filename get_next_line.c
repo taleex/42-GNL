@@ -6,7 +6,7 @@
 /*   By: jorgferr <jorgferr@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 10:45:14 by jorgferr          #+#    #+#             */
-/*   Updated: 2026/12/02 12:48:50 by jorgferr         ###   ########.fr       */
+/*   Updated: 2026/12/03 14:38:20 by jorgferr         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,7 @@ char	*get_next_line(int fd)
 
 	if (fd < 0 || BUFFER_SIZE < 1)
 		return (NULL);
+	line = NULL;
 	if (ft_strlen(buf) && !ft_strjoin(&line, buf))
 		return (NULL);
 	nl = ft_strchr(line, '\n');
@@ -33,27 +34,27 @@ char	*get_next_line(int fd)
 			return (ft_split_buf(line, buf, ft_strlen(line)));
 		buf[by_r] = '\0';
 		if (!ft_strjoin(&line, buf))
-			return (NULL);
+			return (*buf = '\0', NULL);
 		nl = ft_strchr(line, '\n');
 	}
 	return (ft_split_buf(line, buf, nl + 1));
 }
 
-// #include <stdio.h>
+#include <stdio.h>
 
-// int	main(void)
-// {
-// 	char *s;
-// 	int fd;
+int	main(void)
+{
+	char	*s;
+	int		fd;
 
-// 	fd = open("test.txt", 0);
-// 	while (1)
-// 	{
-// 		s = get_next_line(fd);
-// 		if (!s)
-// 			break;
-// 		printf("%s", s);
-// 		free(s);
-// 	}
-// 	close(fd);
-// }
+	fd = open("test.txt", 0);
+	while (1)
+	{
+		s = get_next_line(fd);
+		if (!s)
+			break;
+		printf("%s", s);
+		free(s);
+	}
+	close(fd);
+}
