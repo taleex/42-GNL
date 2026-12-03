@@ -6,7 +6,7 @@
 /*   By: jorgferr <jorgferr@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 10:45:14 by jorgferr          #+#    #+#             */
-/*   Updated: 2026/12/03 14:38:20 by jorgferr         ###   ########.fr       */
+/*   Updated: 2026/12/03 15:22:42 by jorgferr         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,22 +39,21 @@ char	*get_next_line(int fd)
 	}
 	return (ft_split_buf(line, buf, nl + 1));
 }
+// #include <stdio.h>
 
-#include <stdio.h>
+// int	main(void)
+// {
+// 	char	*s;
+// 	int		fd;
 
-int	main(void)
-{
-	char	*s;
-	int		fd;
-
-	fd = open("test.txt", 0);
-	while (1)
-	{
-		s = get_next_line(fd);
-		if (!s)
-			break;
-		printf("%s", s);
-		free(s);
-	}
-	close(fd);
-}
+// 	fd = open("test.txt", 0);
+// 	while (1)
+// 	{
+// 		s = get_next_line(fd);
+// 		if (!s)
+// 			break;
+// 		printf("%s", s);
+// 		free(s);
+// 	}
+// 	close(fd);
+// }
