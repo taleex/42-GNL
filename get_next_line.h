@@ -6,7 +6,7 @@
 /*   By: jorgferr <jorgferr@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 10:41:55 by jorgferr          #+#    #+#             */
-/*   Updated: 2026/12/07 12:52:40 by jorgferr         ###   ########.fr       */
+/*   Updated: 2026/12/07 13:11:59 by jorgferr         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@
 # endif
 # if BUFFER_SIZE > 1000000
 #  undef BUFFER_SIZE
-#  define BUFFER_SIZE 1000000
+#  define BUFFER_SIZE 100000
 # endif
 
 # include <unistd.h>
