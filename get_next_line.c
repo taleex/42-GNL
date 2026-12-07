@@ -6,7 +6,7 @@
 /*   By: jorgferr <jorgferr@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 10:45:14 by jorgferr          #+#    #+#             */
-/*   Updated: 2026/12/03 15:22:42 by jorgferr         ###   ########.fr       */
+/*   Updated: 2026/12/07 13:01:07 by jorgferr         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,6 +40,7 @@ char	*get_next_line(int fd)
 	return (ft_split_buf(line, buf, nl + 1));
 }
 // #include <stdio.h>
+// #include <fcntl.h>
 
 // int	main(void)
 // {
@@ -51,7 +52,7 @@ char	*get_next_line(int fd)
 // 	{
 // 		s = get_next_line(fd);
 // 		if (!s)
-// 			break;
+// 			break ;
 // 		printf("%s", s);
 // 		free(s);
 // 	}
