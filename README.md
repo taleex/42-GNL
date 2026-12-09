@@ -2,15 +2,20 @@
 
 # Get Next Line
 
+A 42 School project implementing a C function that reads one line at a time
+from a file descriptor.
+
 ## Description
 
-`get_next_line` is a C function that returns one line at a time from a file descriptor, each time it is called. The line includes the trailing `\n`, except for the last line of a file that doesn't end with one.
+`get_next_line` returns the next line each time it is called. The returned line includes the trailing `\n` when present. The caller is responsible for freeing the returned string.
+
+The current implementation uses one static buffer, so it is intended to read from one file descriptor at a time.
 
 ### Files
 
 | File | Description |
 | --- | --- |
-| [get_next_line.h](./get_next_line.h) | Includes, function prototypes and the default `BUFFER_SIZE` (100). |
+| [get_next_line.h](./get_next_line.h) | Includes, function prototypes and `BUFFER_SIZE` (default: 100; limited to 1-100000). |
 | [get_next_line.c](./get_next_line.c) | Main function and its reading logic. |
 | [get_next_line_utils.c](./get_next_line_utils.c) | Helper functions. |
 
@@ -31,7 +36,7 @@
 
 ## Instructions
 
-Compile with the `BUFFER_SIZE` flag (a default of 100 is used if you omit it):
+Compile with the desired `BUFFER_SIZE` (defaults to 100 if omitted):
 
 ```sh
 cc -Wall -Wextra -Werror -D BUFFER_SIZE=42 get_next_line.c get_next_line_utils.c main.c -o gnl
