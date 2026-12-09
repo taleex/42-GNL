@@ -6,11 +6,7 @@
 /*   By: username <username@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 10:45:14 by jorgferr          #+#    #+#             */
-<<<<<<< Updated upstream
-/*   Updated: 2026/12/07 13:12:14 by jorgferr         ###   ########.fr       */
-=======
-/*   Updated: 2026/12/04 11:17:06 by username         ###   ########.fr       */
->>>>>>> Stashed changes
+/*   Updated: 2026/12/09 17:19:37 by username         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,43 +39,22 @@ char	*get_next_line(int fd)
 	}
 	return (ft_split_buf(line, buf, nl + 1));
 }
-<<<<<<< Updated upstream
 // #include <stdio.h>
 // #include <fcntl.h>
-=======
-#include <stdio.h>
->>>>>>> Stashed changes
 
-int	main(void)
-{
-	char	*s;
-	int		fd;
-	int fd2;
+// int	main(void)
+// {
+// 	char	*s;
+// 	int		fd;
 
-<<<<<<< Updated upstream
 // 	fd = open("test.txt", 0);
 // 	while (1)
 // 	{
 // 		s = get_next_line(fd);
 // 		if (!s)
-// 			break ;
+// 			break;
 // 		printf("%s", s);
 // 		free(s);
 // 	}
 // 	close(fd);
 // }
-=======
-	fd = open("test.txt", 0);
-	fd2 = open("test2.txt",1);
-	while (1)
-	{
-		s = get_next_line(fd);
-		write(fd2, s, ft_strlen(s));
-		if (!s)
-			break;
-		printf("%s", s);
-		free(s);
-	}
-	close(fd);
-}
->>>>>>> Stashed changes
