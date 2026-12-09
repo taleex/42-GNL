@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   get_next_line.h                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jorgferr <jorgferr@student.42.fr>          +#+  +:+       +#+        */
+/*   By: username <username@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 10:41:55 by jorgferr          #+#    #+#             */
-/*   Updated: 2026/12/07 13:11:59 by jorgferr         ###   ########.fr       */
+/*   Updated: 2026/12/09 17:17:27 by username         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@
 #  undef BUFFER_SIZE
 #  define BUFFER_SIZE 1
 # endif
-# if BUFFER_SIZE > 1000000
+# if BUFFER_SIZE > 100000
 #  undef BUFFER_SIZE
 #  define BUFFER_SIZE 100000
 # endif
